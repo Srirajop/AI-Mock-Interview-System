@@ -1,0 +1,49 @@
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Database
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build outputs
+build/
+*.egg-info/
+
+# Artifacts & Backups
+AI-RESUME-BOT-CAPSTONE-main/
+AI-RESUME-BOT-CAPSTONE-main.zip
+legacy_app/
+reference_project/
+interview_bot.db
