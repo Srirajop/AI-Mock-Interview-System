@@ -17,6 +17,10 @@ load_dotenv()
 _db_url = os.getenv("DATABASE_URL", "sqlite:///../interview_bot.db")
 if _db_url.startswith("sqlite:///") and "aiosqlite" not in _db_url:
     DATABASE_URL = _db_url.replace("sqlite:///", "sqlite+aiosqlite:///")
+elif _db_url.startswith("mysql://") and "aiomysql" not in _db_url:
+    DATABASE_URL = _db_url.replace("mysql://", "mysql+aiomysql://")
+elif _db_url.startswith("mysql+pymysql://"):
+    DATABASE_URL = _db_url.replace("mysql+pymysql://", "mysql+aiomysql://")
 else:
     DATABASE_URL = _db_url
 

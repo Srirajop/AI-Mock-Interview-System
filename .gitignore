@@ -47,3 +47,6 @@ AI-RESUME-BOT-CAPSTONE-main.zip
 legacy_app/
 reference_project/
 interview_bot.db
+
+# App Cache
+backend/app/cache/
